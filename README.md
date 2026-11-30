@@ -53,7 +53,7 @@ In-play markets may settle on the official full-time score or only on goals scor
 
 ## Licence
 
-MIT (or the licence you choose when you publish the repo).
+MIT — see [LICENSE](LICENSE).
 
 ## 中文簡介（香港用語）
 
