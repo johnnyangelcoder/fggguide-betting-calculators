@@ -1,0 +1,33 @@
+{
+  "name": "fggguide-betting-calculators",
+  "version": "1.0.0",
+  "description": "Vanilla JavaScript helpers that settle football Asian handicap and over/under bets, including quarter lines. For education only; this package does not take bets.",
+  "license": "MIT",
+  "author": "FGG Guide",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "calc-core.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/johnnyangelcoder/fggguide-betting-calculators.git"
+  },
+  "homepage": "https://96fggguide.com/",
+  "bugs": {
+    "url": "https://github.com/johnnyangelcoder/fggguide-betting-calculators/issues"
+  },
+  "keywords": [
+    "asian-handicap",
+    "over-under",
+    "odds",
+    "hong-kong-odds",
+    "settlement",
+    "calculator"
+  ]
+}
