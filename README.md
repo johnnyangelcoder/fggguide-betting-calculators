@@ -13,6 +13,7 @@ This repository is for settlement maths. It does not take bets, store your stake
 * Results: full win, half win, push, half loss, full loss, plus payout and net profit.
 * Odds can be entered as European decimal or converted from Hong Kong odds (decimal = hongKong + 1).
 
+* Quinella place (位置Q) pools: bet count for single, multiple and banker (膽拖) tickets, cost, returns per HK$10 dividend and break-even (see quinella-place/quinella-place.js).
 ## Published test case
 
 Hong Kong Jockey Club published example: stake HK$200 on [−1/−1.5] (line −1.25) at decimal odds 2.00.
@@ -29,6 +30,7 @@ The unit tests in this repo check those two figures.
 * Bonus-turnover calculator
 * Worked HKD simulations
 
+* Quinella place (位置Q) calculator
 The demos run in your browser and do not require an account.
 
 ## Usage
@@ -58,3 +60,5 @@ MIT — see [LICENSE](LICENSE).
 ## 中文簡介（香港用語）
 
 呢個儲存庫係足球亞洲讓球同入球大細嘅結算函式，包括四分一盤（注碼拆成兩半）。真人測試用咗香港賽馬會公佈嘅例子：HK$200 買 [−1/−1.5]、歐洲盤 2.00，贏 1 球派彩 HK$100，贏 2 球派彩 HK$400。免費示範：https://96fggguide.com/tools/asian-handicap-calculator/ 。呢度只講數學，唔收注，亦唔係投注建議。18+。
+
+新增位置Q計算機（注數、成本、派彩同回本）：https://96fggguide.com/tools/quinella-place-calculator/ 。
